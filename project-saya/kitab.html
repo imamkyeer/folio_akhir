@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Arsip Kitab - Imam</title>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons tetap dipakai untuk ikon bi-* -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN & Konfigurasi Tema -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: "#0d0d0d",
+              surface: "#1a1a1a",
+              section: "#121212",
+              default: "#b3b3b3",
+              accent: "#b187ab",
+              "accent-hover": "#cb9ec5",
+            },
+            fontFamily: {
+              sans: ["Roboto", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
+              heading: ["Playfair Display", "serif"],
+              nav: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="index-page bg-background font-sans text-default overflow-x-hidden">
+    <header
+      id="header"
+      class="header fixed inset-x-0 top-0 z-[997] flex items-center border-b border-accent/20 bg-surface/95 py-3.5 backdrop-blur-[10px]"
+    >
+      <div
+        class="relative mx-auto flex w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8"
+      >
+        <a href="index.html" class="logo flex items-center gap-2">
+          <img
+            src="img/logo.webp"
+            alt="Logo HSI"
+            class="header-logo max-h-9 w-auto object-contain"
+          />
+          <h1
+            class="sitename font-heading text-base font-bold tracking-wider text-white md:text-[22px]"
+          >
+            Imam
+          </h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul class="m-0 flex list-none p-0">
+            <li>
+              <a
+                href="index.html"
+                class="block rounded-md px-3 py-2 font-nav text-xs font-medium text-white/70 transition duration-300 hover:bg-accent/15 hover:text-accent md:text-sm"
+                >Kembali ke Home</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="kitab-section bg-background pt-[120px] pb-[60px]">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 text-center">
+            <h2 class="mb-2 font-heading text-3xl font-bold text-white md:text-4xl">
+              Arsip Kitab & Setoran
+            </h2>
+            <p class="text-neutral-400">
+              Daftar ilmu, karya tulis, dan rekaman setoran yang telah dipelajari.
+            </p>
+            <hr class="mx-auto mt-4 w-1/4 border-white/25" />
+          </div>
+
+          <!-- KITAB 1 -->
+          <div
+            class="mb-10 rounded-[15px] border border-accent/20 bg-surface p-[30px]"
+          >
+            <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
+              <div class="text-center lg:col-span-4 lg:text-left">
+                <div
+                  class="mx-auto mb-5 aspect-[3/4] w-full max-w-[180px] overflow-hidden rounded-[10px] border border-accent/30 bg-accent/15 p-2 shadow-[0_8px_20px_rgba(0,0,0,0.5)]"
+                >
+                  <img
+                    src="aqidatuna.jpg"
+                    alt="Cover Kitab Matan Al-Ajurrumiyyah"
+                    class="h-full w-full rounded-[6px] object-cover"
+                  />
+                </div>
+
+                <h3 class="mb-2 font-heading text-2xl font-bold text-white">
+                  KITAB AQIDATUNA
+                </h3>
+                <span
+                  class="mb-3 inline-block rounded-md bg-neutral-600 px-2.5 py-1 text-xs font-semibold text-white"
+                  >Ilmu Aqidah</span
+                >
+                <p class="text-sm text-neutral-400">
+                  Kitab dasar yang meringkas poin-poin dalam beraqidah
+                </p>
+
+                <div
+                  class="mt-6 rounded-[10px] border border-dashed border-accent bg-accent/10 p-5 text-center"
+                >
+                  <i class="bi bi-file-earmark-pdf mb-2 block text-4xl text-red-500"></i>
+                  <h6 class="text-sm font-bold text-white">Karya Tulis / Resume</h6>
+                  <p class="mb-3 text-xs text-neutral-400">
+                    Penjelasan ringkas hasil pembelajaran
+                  </p>
+                  <a
+                    href="Karya_Tulis_Aqidatuna.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex w-full items-center justify-center rounded-md bg-accent py-2 text-sm font-semibold text-black transition duration-300 hover:bg-accent-hover"
+                  >
+                    <i class="bi bi-eye mr-1.5"></i> Buka / Download PDF
+                  </a>
+                </div>
+              </div>
+
+              <div class="lg:col-span-8">
+                <h5 class="mb-3 font-heading text-lg font-bold text-white">
+                  <i class="bi bi-collection-play mr-2 text-amber-400"></i>Kumpulan Video Setoran
+                </h5>
+                <div
+                  class="rounded-xl border border-white/5 bg-white/[0.02] p-5"
+                >
+                  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source
+                          src="https://drive.google.com/file/d/1NQ_p5VmWVmiVnSPHx1CpM9LRd0dZ0MVf/view?usp=sharing.drive"
+                          type="video/mp4"
+                        />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 1:
+                      </span>
+                    </div>
+
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-bab-irab.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 2:
+                      </span>
+                    </div>
+
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-bab-afal.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 3:
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- KITAB 2 -->
+          <div
+            class="mb-10 rounded-[15px] border border-accent/20 bg-surface p-[30px]"
+          >
+            <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
+              <div class="text-center lg:col-span-4 lg:text-left">
+                <div
+                  class="mx-auto mb-5 aspect-[3/4] w-full max-w-[180px] overflow-hidden rounded-[10px] border border-accent/30 bg-accent/15 p-2 shadow-[0_8px_20px_rgba(0,0,0,0.5)]"
+                >
+                  <img
+                    src="fathul_ali.jpg"
+                    alt="Cover Kitab Matan At-Taqrib"
+                    class="h-full w-full rounded-[6px] object-cover"
+                  />
+                </div>
+
+                <h3 class="mb-2 font-heading text-2xl font-bold text-white">
+                  KITAB FATHUL ALI
+                </h3>
+                <span
+                  class="mb-3 inline-block rounded-md bg-neutral-600 px-2.5 py-1 text-xs font-semibold text-white"
+                  >Ilmu Fiqih</span
+                >
+                <p class="text-sm text-neutral-400">
+                  Kitab fiqih dasar hukum praktis ibadah harian mulai dari bersuci (thaharah), shalat, hingga zakat.
+                </p>
+
+                <div
+                  class="mt-6 rounded-[10px] border border-dashed border-accent bg-accent/10 p-5 text-center"
+                >
+                  <i class="bi bi-file-earmark-pdf mb-2 block text-4xl text-red-500"></i>
+                  <h6 class="text-sm font-bold text-white">Karya Tulis / Resume</h6>
+                  <p class="mb-3 text-xs text-neutral-400">
+                    Penjelasan ringkas hasil pembelajaran
+                  </p>
+                  <a
+                    href="Karya_Tulis_Fathul_Ali.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex w-full items-center justify-center rounded-md bg-accent py-2 text-sm font-semibold text-black transition duration-300 hover:bg-accent-hover"
+                  >
+                    <i class="bi bi-eye mr-1.5"></i> Buka / Download PDF
+                  </a>
+                </div>
+              </div>
+
+              <div class="lg:col-span-8">
+                <h5 class="mb-3 font-heading text-lg font-bold text-white">
+                  <i class="bi bi-collection-play mr-2 text-amber-400"></i>Kumpulan Video Setoran
+                </h5>
+                <div
+                  class="rounded-xl border border-white/5 bg-white/[0.02] p-5"
+                >
+                  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-taqrib-1.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 1:
+                      </span>
+                    </div>
+
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-taqrib-2.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 2:
+                      </span>
+                    </div>
+
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-taqrib-3.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 3:
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- KITAB 3 -->
+          <div
+            class="mb-10 rounded-[15px] border border-accent/20 bg-surface p-[30px]"
+          >
+            <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
+              <div class="text-center lg:col-span-4 lg:text-left">
+                <div
+                  class="mx-auto mb-5 aspect-[3/4] w-full max-w-[180px] overflow-hidden rounded-[10px] border border-accent/30 bg-accent/15 p-2 shadow-[0_8px_20px_rgba(0,0,0,0.5)]"
+                >
+                  <img
+                    src="nabiyyuna.jpg"
+                    alt="Cover Kitab Ketiga"
+                    class="h-full w-full rounded-[6px] object-cover"
+                  />
+                </div>
+
+                <h3 class="mb-2 font-heading text-2xl font-bold text-white">
+                  KITAB NABIYYUNA
+                </h3>
+                <span
+                  class="mb-3 inline-block rounded-md bg-neutral-600 px-2.5 py-1 text-xs font-semibold text-white"
+                  >Sekitar Siroh Nabi</span
+                >
+                <p class="text-sm text-neutral-400">
+                  Kumpulan ringkasan dari kisah nabi
+                </p>
+
+                <div
+                  class="mt-6 rounded-[10px] border border-dashed border-accent bg-accent/10 p-5 text-center"
+                >
+                  <i class="bi bi-file-earmark-pdf mb-2 block text-4xl text-red-500"></i>
+                  <h6 class="text-sm font-bold text-white">Karya Tulis / Resume</h6>
+                  <p class="mb-3 text-xs text-neutral-400">
+                    Penjelasan ringkas hasil pembelajaran
+                  </p>
+                  <a
+                    href="Karya_Tulis_Nabiyyuna_Imam_Surya_Dimeja_Tanpa_NIS.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex w-full items-center justify-center rounded-md bg-accent py-2 text-sm font-semibold text-black transition duration-300 hover:bg-accent-hover"
+                  >
+                    <i class="bi bi-eye mr-1.5"></i> Buka / Download PDF
+                  </a>
+                </div>
+              </div>
+
+              <div class="lg:col-span-8">
+                <h5 class="mb-3 font-heading text-lg font-bold text-white">
+                  <i class="bi bi-collection-play mr-2 text-amber-400"></i>Kumpulan Video Setoran
+                </h5>
+                <div
+                  class="rounded-xl border border-white/5 bg-white/[0.02] p-5"
+                >
+                  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-arbain-1.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 1
+                      </span>
+                    </div>
+
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-arbain-2.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 2
+                      </span>
+                    </div>
+
+                    <div class="mb-2">
+                      <video
+                        controls
+                        preload="metadata"
+                        class="w-full rounded-lg border border-accent/30 bg-black"
+                      >
+                        <source src="video/setoran-arbain-3.mp4" type="video/mp4" />
+                        Browser kamu tidak mendukung pemutaran video.
+                      </video>
+                      <span class="mt-1.5 block text-sm text-default">
+                        <i class="bi bi-play-circle mr-1"></i> Setoran Marhalah 3
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      id="footer"
+      class="footer border-t border-white/5 bg-[#050505] py-6 text-center text-white"
+    >
+      <div class="mx-auto max-w-6xl px-4">
+        <p class="m-0 text-sm text-neutral-400">
+          Arsip Pendidikan Imam - HSI BS Purworejo
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
